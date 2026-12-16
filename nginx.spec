@@ -21,7 +21,7 @@
 Name: nginx-lua-waf
 Summary: High performance web server nginx with lua, modsecurity and njs plugins
 Version: 1.31.11
-Release: 1%{?dist}
+Release: 2%{?dist}
 Conflicts: nginx nginx-mimetypes nginx-core luajit
 
 Source0: https://nginx.org/download/nginx-%{version}.tar.gz
